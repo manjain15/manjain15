@@ -28,8 +28,6 @@ Second-year UNSW student doing a double degree in **Computer Science and Mathema
 - 🔀 Merged PR [#14](https://github.com/manjain15/vanam/pull/14) in [manjain15/vanam](https://github.com/manjain15/vanam)
 - 🔀 Merged PR [#13](https://github.com/manjain15/vanam/pull/13) in [manjain15/vanam](https://github.com/manjain15/vanam)
 - 🔀 Merged PR [#12](https://github.com/manjain15/vanam/pull/12) in [manjain15/vanam](https://github.com/manjain15/vanam)
-- 🔀 Merged PR [#11](https://github.com/manjain15/vanam/pull/11) in [manjain15/vanam](https://github.com/manjain15/vanam)
-- 🔀 Merged PR [#10](https://github.com/manjain15/vanam/pull/10) in [manjain15/vanam](https://github.com/manjain15/vanam)
 <!--END_SECTION:activity-->
 
 ## Projects
